@@ -14,7 +14,7 @@ I build web applications with React and TypeScript, from first commit to product
 - Pre-rendered site in German and English
 - Automated stock updates: bikes and photos refresh every 2 hours during the day, and the site redeploys only when something changed
 - The owner edits texts in a CMS, and a build check stops broken or non-compliant content before it goes live
-- No trackers or cookies; Google reviews load through a server-side proxy
+- Google reviews load through a server-side proxy
 
 *The source code is private. I'm happy to walk through the architecture in an interview.*
 

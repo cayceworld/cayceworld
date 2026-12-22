@@ -33,6 +33,6 @@ I build web applications with React and TypeScript, from first commit to product
 ## Skills
 
 **Languages:** TypeScript, JavaScript, HTML, CSS/SCSS  
-**Frontend:** React, React Router, Redux, Relay, GraphQL, Tailwind CSS  
+**Frontend:** React, Angular, React Router, Redux, Relay, GraphQL, Tailwind CSS  
 **Tools:** Git, GitHub Actions, Cloudflare Workers, Vite, Webpack, Figma  
 **Learning now:** Node.js
